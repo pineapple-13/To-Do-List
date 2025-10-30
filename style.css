@@ -1,0 +1,97 @@
+body{
+    background: #86d1bf;
+    font-family: cursive;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(54, 177, 138);
+}
+
+#to-do{
+    background: #13222a;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px #000000;
+    width: 350px;
+    text-align: center;
+}
+
+#task-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#taskinput{
+    height: 40px;
+    width: 300px;
+    border: 2px solid #86d1bf;
+    border-radius: 10px 0 0 10px ;
+}
+
+#add{
+    background: #86d1bf;
+    color: white;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    height: 45px;
+    width: 50px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+#add:hover{
+    background: #7ac5b3;
+}
+
+ul{
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+li{
+    background: white;
+    margin-bottom: 10px;
+    padding: 10px;
+    display: flex;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+li.completed label{
+    text-decoration: line-through;
+    color: rgb(94, 115, 114);
+}
+
+
+label{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    cursor: pointer;
+    flex-grow: 1;
+}
+
+input[type="checkbox"]{
+    accent-color: rgb(99, 177, 251);
+    height: 20px;
+}
+
+button{
+    background: rgb(99, 177, 251);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 20px;
+    width: 20px;
+    
+}
+
+button:hover{
+    background-color: rgb(117, 191, 255);
+}
